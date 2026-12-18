@@ -1,0 +1,31 @@
+Column,Description
+EmployeeID,Synthetic employee identifier; not a real person identifier.
+Age,Employee age in years.
+Gender,Self-reported gender category in this synthetic dataset.
+Department,Department where the employee works.
+JobRole,Employee job role.
+BusinessTravel,Frequency/category of business travel.
+DistanceFromHome,"Approximate distance from home to workplace (synthetic units, treated as a numeric measure)."
+EducationField,Employee education field.
+Education,"Education level coded 1–5; numeric category, not a continuous measurement."
+EnvironmentSatisfaction,Work-environment satisfaction score from 1 (low) to 4 (high).
+JobInvolvement,Job involvement score from 1 (low) to 4 (high).
+JobLevel,Job level coded 1–5.
+JobSatisfaction,Job satisfaction score from 1 (low) to 4 (high).
+MaritalStatus,Marital status category.
+MonthlyIncome,Synthetic monthly income amount in unspecified currency units.
+MonthlyRate,Synthetic monthly rate value; units are unspecified.
+NumCompaniesWorked,Number of previous companies worked for.
+OverTime,Whether the employee works overtime (Yes/No).
+PercentSalaryHike,Salary hike percentage.
+PerformanceRating,Performance rating coded 3–4.
+RelationshipSatisfaction,Relationship satisfaction score from 1 (low) to 4 (high).
+StockOptionLevel,Stock option level coded 0–3.
+TotalWorkingYears,Total years of professional work experience.
+TrainingTimesLastYear,Number of training sessions attended last year.
+WorkLifeBalance,Work-life balance score from 1 (low) to 4 (high).
+YearsAtCompany,Total years employed at the current company.
+YearsInCurrentRole,Years in the current job role.
+YearsSinceLastPromotion,Years since the last promotion.
+YearsWithCurrManager,Years working with the current manager.
+Attrition,Target label: whether the employee left the company (Yes/No).

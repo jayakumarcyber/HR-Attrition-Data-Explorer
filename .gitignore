@@ -1,0 +1,32 @@
+# Secrets & local config
+.env
+frontend/.env.local
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Next.js build & dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Uploaded runtime copies & processed outputs
+data/raw/uploads/*
+!data/raw/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
